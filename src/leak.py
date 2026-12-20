@@ -1,7 +1,7 @@
 import numpy as np,pandas as pd
 from scipy.stats import rankdata
 from sklearn.linear_model import LogisticRegression as LR
-P='/virtiofs/work/bambang/jisa/av/'
+import sys;P=sys.argv[1]   # dir with lavdf_a_*/lavdf_b_* from av_extract2.py (e.g. out/), trailing slash
 A=pd.read_csv(P+'lavdf_a_meta.csv');EA=np.load(P+'lavdf_a_emb.npy');B=pd.read_csv(P+'lavdf_b_meta.csv');EB=np.load(P+'lavdf_b_emb.npy')
 A['ia']=range(len(A));B['ib']=range(len(B));M=A.merge(B[['file','ib']],on='file');print('n',len(M),'skipped',len(A)-len(M))
 def auc(y,s):
