@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it."
+title: "Code for: Finite-Sample Certification of Audio-Visual Fusion for Deepfake Triage"
+authors:
+  - family-names: Sugiantoro
+    given-names: Bambang
+    affiliation: "Department of Informatics, UIN Sunan Kalijaga, Yogyakarta, Indonesia"
+  - family-names: Hafizuddin
+    given-names: Faiz Akhmad
+    affiliation: "Department of Informatics, UIN Sunan Kalijaga, Yogyakarta, Indonesia"
+license: MIT
+repository-code: "https://github.com/bambangsugiantoro/certified-av-deepfake-triage"
+version: "1.0.0"
+date-released: "2026-12-20"
