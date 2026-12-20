@@ -1,5 +1,5 @@
 import sys,json,tarfile,subprocess,io,random,numpy as np,soundfile as sf,imageio_ffmpeg
-M='/virtiofs/work/bambang/jisa/data/lavdf/LAV-DF/metadata.min.json';T='/virtiofs/work/bambang/jisa/data/lavdf/LAV-DF.tar'
+M,T=sys.argv[1],sys.argv[2]   # metadata json, LAV-DF.tar
 m=json.load(open(M));byf={x['file']:x for x in m};random.seed(1)
 print('orig examples',[x['original'] for x in m if x['original']][:3],flush=True)
 ff=imageio_ffmpeg.get_ffmpeg_exe();tf=tarfile.open(T)
