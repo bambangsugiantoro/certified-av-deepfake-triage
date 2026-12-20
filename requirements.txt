@@ -1,0 +1,10 @@
+torch>=2.2
+transformers>=4.40
+numpy
+pandas
+scipy
+scikit-learn
+opencv-python
+soundfile
+imageio-ffmpeg
+facenet-pytorch
