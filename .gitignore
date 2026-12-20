@@ -1,0 +1,6 @@
+data/
+out/
+*.npy
+*.mp4
+*.tar
+__pycache__/
