@@ -6,7 +6,7 @@ Code for the manuscript *Finite-Sample Certification of Audio-Visual Fusion for 
 - `src/av3.py` audio (wav2vec 2.0 layers 3/6/9/12) and video (DINOv2-small, Haar face/mouth crops) features for 3,600 LAV-DF clips.
 - `src/av4.py` same visual features with the MTCNN detector (ablation).
 - `src/fuse4.py` probes, mean/max/stacked fusion, Clopper–Pearson certified threshold vs empirical quantile, 500 random splits.
-- `src/leak.py`, `src/pair.py`, `src/pair2.py`, `src/av_extract2.py` audio-shortcut audit (AAC re-encoding; paired waveform comparison with the `original` clip).
+- `src/leak.py <dir>`, `src/pair.py <metadata.json> <LAV-DF.tar>`, `src/pair2.py <metadata.json> <LAV-DF.tar>`, `src/av_extract2.py` audio-shortcut audit (AAC re-encoding; paired waveform comparison with the `original` clip).
 - `slurm/run_av4.sbatch` example job script.
 
 ## Data
