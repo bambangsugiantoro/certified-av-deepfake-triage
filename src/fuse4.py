@@ -2,7 +2,7 @@
 import sys,numpy as np,pandas as pd
 from scipy.stats import beta,rankdata
 from sklearn.linear_model import LogisticRegression as LR
-B=sys.argv[1] if len(sys.argv)>1 else '/virtiofs/work/bambang/SIViP/av/lavdf_a'
+B=sys.argv[1]   # feature prefix, e.g. out/lavdf_a
 M=pd.read_csv(B+'_m3.csv');EA=np.load(B+'_a3.npy');EV=np.load(B+'_v3.npy')
 print('n',len(M),'EA',EA.shape,'EV',EV.shape,'det',round(M.det.mean(),3),flush=True)
 z=lambda E,tr:(E-E[tr].mean(0))/(E[tr].std(0)+1e-6)
