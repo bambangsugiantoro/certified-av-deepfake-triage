@@ -1,0 +1,12 @@
+{
+  "title": "Code for: Finite-Sample Certification of Audio-Visual Fusion for Deepfake Triage",
+  "upload_type": "software",
+  "description": "Feature extraction (wav2vec 2.0, DINOv2, Haar/MTCNN face crops), fusion and Clopper-Pearson certified-threshold experiments on LAV-DF. No dataset content is included.",
+  "creators": [
+    {"name": "Sugiantoro, Bambang", "affiliation": "UIN Sunan Kalijaga, Yogyakarta, Indonesia"},
+    {"name": "Hafizuddin, Faiz Akhmad", "affiliation": "UIN Sunan Kalijaga, Yogyakarta, Indonesia"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["deepfake detection", "audio-visual fusion", "Clopper-Pearson", "conformal calibration"]
+}
